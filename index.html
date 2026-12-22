@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lumière Beauty offers professional hair styling, coloring, treatments and cuts.">
+    <title>Lumière Beauty — Hair & Beauty Salon</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="#home" class="logo">Lumière<span>.</span></a>
+
+        <button id="menu-button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+            ☰
+        </button>
+
+        <nav id="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#book" class="nav-book">Book an appointment</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <div id="hero-content">
+                <p class="eyebrow">HAIR & BEAUTY SALON</p>
+
+                <h1>Beauty is in the details.</h1>
+
+                <p class="hero-description">
+                    A space dedicated to your beauty, with professional
+                    care and styles that bring out the best in you.
+                </p>
+
+                <a href="#book" class="primary-link">
+                    Book an appointment <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/imgInterior.jpg"
+                     alt="Interior of Lumière Beauty salon">
+            </div>
+        </section>
+
+        <section id="services">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT WE OFFER</p>
+                <h2>Our services</h2>
+                <p>
+                    Professional care and attention to detail,
+                    tailored to your individual style.
+                </p>
+            </div>
+
+            <ul class="service-list">
+                <li>
+                    <span class="service-number">01</span>
+                    <div>
+                        <h3>Hair Styling</h3>
+                        <p>
+                            Transform your look with our expert
+                            hair styling services.
+                        </p>
+                    </div>
+                    <span class="price">From $40</span>
+                </li>
+
+                <li>
+                    <span class="service-number">02</span>
+                    <div>
+                        <h3>Coloring & Highlighting</h3>
+                        <p>
+                            Enhance your natural beauty with
+                            professional coloring and highlights.
+                        </p>
+                    </div>
+                    <span class="price">From $60</span>
+                </li>
+
+                <li>
+                    <span class="service-number">03</span>
+                    <div>
+                        <h3>Hair Treatments</h3>
+                        <p>
+                            Restore and maintain the health of
+                            your hair with specialized treatments.
+                        </p>
+                    </div>
+                    <span class="price">From $80</span>
+                </li>
+
+                <li>
+                    <span class="service-number">04</span>
+                    <div>
+                        <h3>Hair Cuts</h3>
+                        <p>
+                            Get a fresh, flattering cut that
+                            suits your style and face shape.
+                        </p>
+                    </div>
+                    <span class="price">From $30</span>
+                </li>
+            </ul>
+        </section>
+
+        <section id="about">
+            <div class="about-image">
+                <img src="images/imgSalon.jpg"
+                     alt="Professional hair washing at Lumière Beauty">
+            </div>
+
+            <div id="about-content">
+                <p class="eyebrow">A LITTLE ABOUT US</p>
+                <h2>Care that makes a difference.</h2>
+
+                <p>
+                    Welcome to Lumière Beauty. We are a team of
+                    passionate professionals dedicated to providing
+                    exceptional hair and beauty services.
+                </p>
+
+                <p>
+                    From everyday care to a completely new look,
+                    our goal is to make every visit a comfortable
+                    and enjoyable experience.
+                </p>
+
+                <a href="#book" class="text-link">
+                    Visit us <span>↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <div class="section-heading">
+                <p class="eyebrow">OUR WORK</p>
+                <h2>Recent creations</h2>
+                <p>
+                    A selection of our work, from everyday styles
+                    to something a little different.
+                </p>
+            </div>
+
+            <div class="gallery">
+                <img src="images/imgHairCut.jpg" alt="Professional haircut">
+                <img src="images/imgTreatment.jpg" alt="Hair treatment">
+                <img src="images/imgHighlight.jpg" alt="Hair highlighting">
+                <img src="images/imgStyling.jpg" alt="Professional hair styling">
+            </div>
+        </section>
+
+        <section id="book">
+            <div class="booking-intro">
+                <p class="eyebrow">YOUR NEXT VISIT</p>
+                <h2>Let's make time for you.</h2>
+                <p>
+                    Tell us what you are looking for and
+                    request your appointment.
+                </p>
+            </div>
+
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email" required>
+                    </div>
+                </div>
+
+                <fieldset>
+                    <legend>Select your service</legend>
+
+                    <div class="service-options">
+                        <label>
+                            <input type="checkbox" name="services" value="Hair Cuts">
+                            Hair Cuts
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="services" value="Hair Treatment">
+                            Hair Treatment
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="services" value="Hair Highlighting">
+                            Hair Highlighting
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="services" value="Hair Styling">
+                            Hair Styling
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="date">Preferred date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientMessage">Additional message (optional)</label>
+                    <textarea id="clientMessage" name="clientMessage"
+                              placeholder="Tell us anything we should know..."></textarea>
+                </div>
+
+                <button type="submit">
+                    Request an appointment <span>↗</span>
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-main">
+            <div>
+                <a href="#home" class="footer-logo">Lumière<span>.</span></a>
+                <p>Beauty, care and confidence.</p>
+            </div>
+
+            <div class="footer-contact">
+                <p class="eyebrow">GET IN TOUCH</p>
+                <a href="tel:074125932">074125932</a>
+                <a href="mailto:hello@lumierebeauty.com">
+                    hello@lumierebeauty.com
+                </a>
+                <a href="https://www.instagram.com/lumiere_beauty/"
+                   target="_blank" rel="noopener noreferrer">
+                    Instagram ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lumière Beauty. All rights reserved.</p>
+            <a href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
